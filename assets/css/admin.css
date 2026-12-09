@@ -1,0 +1,35 @@
+/* Admin CSS for Local SEO Autopilot */
+.lsa-results {
+    margin-top: 30px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.lsa-score-box {
+    background: #f0f6fc;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.lsa-score-box h2 {
+    color: #2271b1;
+    margin: 0;
+}
+
+pre {
+    background: #f6f7f7;
+    padding: 15px;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+.lsa-analysis-form {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px;
+    margin-top: 20px;
+}

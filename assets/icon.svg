@@ -1,0 +1,61 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="120" fill="#2563eb" opacity="0.1"/>
+  
+  <!-- Main circle -->
+  <circle cx="128" cy="128" r="100" fill="#2563eb"/>
+  
+  <!-- Wright Brothers Biplane -->
+  <g transform="translate(128, 128)">
+    <!-- Top wing -->
+    <rect x="-60" y="-35" width="120" height="8" fill="#ffffff" rx="2"/>
+    
+    <!-- Bottom wing -->
+    <rect x="-60" y="10" width="120" height="8" fill="#ffffff" rx="2"/>
+    
+    <!-- Vertical struts connecting wings -->
+    <rect x="-45" y="-27" width="3" height="37" fill="#ffffff" opacity="0.8"/>
+    <rect x="-25" y="-27" width="3" height="37" fill="#ffffff" opacity="0.8"/>
+    <rect x="-5" y="-27" width="3" height="37" fill="#ffffff" opacity="0.8"/>
+    <rect x="15" y="-27" width="3" height="37" fill="#ffffff" opacity="0.8"/>
+    <rect x="35" y="-27" width="3" height="37" fill="#ffffff" opacity="0.8"/>
+    
+    <!-- Diagonal cross-bracing (authentic Wright Flyer detail) -->
+    <line x1="-45" y1="-27" x2="-25" y2="10" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-25" y1="-27" x2="-45" y2="10" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    
+    <line x1="-5" y1="-27" x2="15" y2="10" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="15" y1="-27" x2="-5" y2="10" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    
+    <line x1="35" y1="-27" x2="55" y2="10" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="55" y1="-27" x2="35" y2="10" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- Fuselage (body) -->
+    <rect x="-15" y="-8" width="40" height="6" fill="#ffffff" rx="1"/>
+    
+    <!-- Tail section -->
+    <g transform="translate(-35, -8)">
+      <!-- Vertical tail -->
+      <rect x="-8" y="-12" width="8" height="24" fill="#ffffff" opacity="0.9" rx="1"/>
+      <!-- Horizontal tail -->
+      <rect x="-12" y="0" width="12" height="4" fill="#ffffff" opacity="0.9" rx="1"/>
+    </g>
+    
+    <!-- Propeller (at front) -->
+    <g transform="translate(30, -5)">
+      <!-- Propeller blades -->
+      <ellipse cx="0" cy="0" rx="3" ry="15" fill="#fbbf24" opacity="0.8"/>
+      <ellipse cx="0" cy="0" rx="15" ry="3" fill="#fbbf24" opacity="0.6"/>
+      <!-- Propeller hub -->
+      <circle cx="0" cy="0" r="3" fill="#fbbf24"/>
+    </g>
+    
+    <!-- Motion lines (to show it's flying/autopilot) -->
+    <g opacity="0.4">
+      <line x1="-75" y1="-20" x2="-85" y2="-20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-75" y1="-10" x2="-90" y2="-10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-75" y1="0" x2="-85" y2="0" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-75" y1="10" x2="-90" y2="10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
